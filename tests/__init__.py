@@ -1,0 +1,1 @@
+"""SecretSentry test suite."""

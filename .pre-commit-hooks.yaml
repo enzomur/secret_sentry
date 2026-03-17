@@ -1,0 +1,19 @@
+# Pre-commit hooks for SecretSentry
+# See https://pre-commit.com for more information
+
+- id: secretsentry
+  name: SecretSentry
+  description: Detect secrets in staged files
+  entry: secretsentry pre-commit
+  language: python
+  types: [text]
+  stages: [pre-commit]
+  pass_filenames: false
+
+- id: secretsentry-scan
+  name: SecretSentry Scan
+  description: Scan files for secrets (all files, not just staged)
+  entry: secretsentry scan
+  language: python
+  types: [text]
+  pass_filenames: true
